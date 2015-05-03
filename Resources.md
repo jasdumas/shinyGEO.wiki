@@ -25,6 +25,8 @@ This page is filled with a nice aggregation of links from the web that enhance m
 ### R Programming
 * [Advanced R](http://adv-r.had.co.nz/) by Hadley Wickham
 
+*  [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual#TOC-Bioconductor) 
+
 ### Shiny
  *  An awesome slide deck by Joe Cheng from RStudio about [Shiny in Bioinformatics](http://master.bioconductor.org/help/course-materials/2013/BioC2013/ShinyInBioinformatics.pdf)
 
