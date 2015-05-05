@@ -1,5 +1,7 @@
-# Resources: Links, Research Papers, and more!
-This page is filled with a nice aggregation of links from the web that enhance my comprehension and support my open-source software development. I plan to also get some _old fashion_ paper books this summer
+This page is filled with a nice aggregation of links from the web that enhance my comprehension and support my open-source software development. I plan to also get some _old fashion_ paper books this summer.
+
+***
+
 ### General
 * [Summary of my GEO-AWS Proposal](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/jasdumas/5668600916475904)
 
@@ -27,7 +29,13 @@ This page is filled with a nice aggregation of links from the web that enhance m
 
 *  [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual#TOC-Bioconductor) 
 
+*  [Bioonductor Submission Guidelines](http://www.bioconductor.org/developers/package-submission/)
+
 ### Shiny
  *  An awesome slide deck by Joe Cheng from RStudio about [Shiny in Bioinformatics](http://master.bioconductor.org/help/course-materials/2013/BioC2013/ShinyInBioinformatics.pdf)
 
 *  [Shiny Articles](http://shiny.rstudio.com/articles/)
+
+*  [A Gallery of Shiny apps made with a shiny app](http://www.showmeshiny.com/)
+
+* Shiny-based packages on Bioconductor (or on in the wild web): [shinyMethyl](http://www.bioconductor.org/packages/release/bioc/html/shinyMethyl.html), [shinyTANDEM](http://www.bioconductor.org/packages/release/bioc/html/shinyTANDEM.html), [shiny-phyloseq](http://joey711.github.io/shiny-phyloseq/)
