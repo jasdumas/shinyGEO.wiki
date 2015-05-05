@@ -38,4 +38,4 @@ This page is filled with a nice aggregation of links from the web that enhance m
 
 *  [A Gallery of Shiny apps made with a shiny app](http://www.showmeshiny.com/)
 
-* Shiny-based packages on Bioconductor (or on in the wild web): [shinyMethyl](http://www.bioconductor.org/packages/release/bioc/html/shinyMethyl.html), [shinyTANDEM](http://www.bioconductor.org/packages/release/bioc/html/shinyTANDEM.html), [shiny-phyloseq](http://joey711.github.io/shiny-phyloseq/)
+* Shiny-based packages on Bioconductor: [shinyMethyl](http://www.bioconductor.org/packages/release/bioc/html/shinyMethyl.html), [shinyTANDEM](http://www.bioconductor.org/packages/release/bioc/html/shinyTANDEM.html), [shiny-phyloseq](http://joey711.github.io/shiny-phyloseq/)
