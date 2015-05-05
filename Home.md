@@ -1,6 +1,6 @@
 # Welcome to the GEO-AWS wiki!
 
-Follow on me on my journey this summer as I participate as a student developer for the R Project for Statistical Computing as part of the [Google Summer of Code 2015 Program](http://www.google-melange.com/gsoc/homepage/google/gsoc2015)! 
+Follow on me on my journey this summer as I participate as a Student Developer for the [R Project for Statistical Computing](http://www.r-project.org/) as part of the [Google Summer of Code 2015 Program!](http://www.google-melange.com/gsoc/homepage/google/gsoc2015) 
 
 I hope to utilize this wiki as a **major** documentation tool for project management, in addition to insightful updates about my progress and experience with Open-Source Software Development.
 
