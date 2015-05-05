@@ -4,6 +4,8 @@ Follow on me on my journey this summer as I participate as a student developer f
 
 I hope to utilize this wiki as a **major** documentation tool for project management, in addition to insightful updates about my progress and experience with Open-Source Software Development.
 
+***
+
 ## Here are the details (and answers to your questions):
 What is the Google Summer of Code program? 
 >Google Summer of Code is a global program that offers student developers stipends to write code for various open source software projects.
