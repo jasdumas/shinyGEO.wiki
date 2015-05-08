@@ -2,10 +2,14 @@ This page is filled with a nice aggregation of links from the web that enhance m
 
 ***
 
-### General
+### Google Summer of Code
+* [Google Melange 2015 Program Page](https://www.google-melange.com/gsoc/homepage/google/gsoc2015)
+
 * [Summary of my GEO-AWS Proposal](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/jasdumas/5668600916475904)
 
 * [Full GEO-AWS Proposal](http://www.google-melange.com/gsoc/proposal/review/student/google/gsoc2015/jasdumas/5629499534213120)
+
+* [R project for statistical computing - GSoC wiki](https://github.com/rstats-gsoc/gsoc2015/wiki)
 
 ### GEO & GEO2R
 *  [GEO FAQs](http://www.ncbi.nlm.nih.gov/geo/info/faq.html)
@@ -29,7 +33,14 @@ This page is filled with a nice aggregation of links from the web that enhance m
 
 *  [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual#TOC-Bioconductor) 
 
+### R Package Development
 *  [Bioonductor Submission Guidelines](http://www.bioconductor.org/developers/package-submission/)
+
+* [Writing an R package from scratch by Hilary Parker](http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
+
+* The companion site for [_R packages_ by Hadley Wickham](http://r-pkgs.had.co.nz/)
+
+* [Creating R Packages: A Tutorial by Friedrich Leisch](http://cran.r-project.org/doc/contrib/Leisch-CreatingPackages.pdf)
 
 ### Shiny
  *  An awesome slide deck by Joe Cheng from RStudio about [Shiny in Bioinformatics](http://master.bioconductor.org/help/course-materials/2013/BioC2013/ShinyInBioinformatics.pdf)
