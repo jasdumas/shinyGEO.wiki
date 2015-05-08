@@ -18,3 +18,5 @@ What does GEO-AWS stand for?
 
 What is Gene Expression?
 >Gene expression is the process by which information from a gene is used in the synthesis of a functional gene product.
+
+![](https://developers.google.com/open-source/soc/images/gsoc2015-300x270.jpg)
