@@ -18,7 +18,7 @@ This page is filled with a nice aggregation of links from the web that enhance m
 
 *  [GEO2R](http://www.ncbi.nlm.nih.gov/geo/info/geo2r.html)
 
-* My favorite data-set to work with is [GSE13507](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13507), and here is the supporting research article: [Predictive value of progression-related gene classifier in primary non-muscle invasive bladder cancer.](http://www.ncbi.nlm.nih.gov/pubmed/20059769)
+* My favorite data-set to work with is [GSE13507](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13507), and here is the supporting research article: [Predictive value of progression-related gene classifier in primary non-muscle invasive bladder cancer.](http://www.ncbi.nlm.nih.gov/pubmed/20059769). This data set is messy but I've memorized the number!
 
 ### Gene Expression
 * [Gene Expression from Nature.com](http://www.nature.com/scitable/topicpage/gene-expression-14121669)
@@ -27,6 +27,8 @@ This page is filled with a nice aggregation of links from the web that enhance m
 *  My Mentor's Lab page: [Bioinformatics @ ECSU](http://bioinformatics.easternct.edu/)
 
 *  [_Bioinformatics Journal_](http://bioinformatics.oxfordjournals.org/)
+
+* [Biostars: Stackoverflow for Bioinformatics](https://www.biostars.org/)
 
 ### R Programming
 * [Advanced R](http://adv-r.had.co.nz/) by Hadley Wickham
