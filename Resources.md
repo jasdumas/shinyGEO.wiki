@@ -23,6 +23,10 @@ This page is filled with a nice aggregation of links from the web that enhance m
 ### Gene Expression
 * [Gene Expression from Nature.com](http://www.nature.com/scitable/topicpage/gene-expression-14121669)
 
+* [DNA Microarray](http://learn.genetics.utah.edu/content/labs/microarray/)
+
+* [DNA Microarray via Wikipedia](https://en.wikipedia.org/wiki/DNA_microarray)
+
 ### Bioinformatics
 *  My Mentor's Lab page: [Bioinformatics @ ECSU](http://bioinformatics.easternct.edu/)
 
