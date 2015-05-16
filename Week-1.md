@@ -1,7 +1,7 @@
 ### Pre-GSoC work
 * May 16th
 
-Here is my tasks from the proposal:
+Here are my tasks from the proposal for week 1:
 
 >**Task**: Improve phenotypic parameter selection method of clicking groups and adding to a input field for group comparison, which is similar to how GEO2R creates groups for comparison.
 
