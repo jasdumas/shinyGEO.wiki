@@ -12,9 +12,8 @@ Here are my tasks from the proposal for week 1:
            callback = "function(table) {
            table.on('click.dt', 'tr', function() {
            $(this).toggleClass('selected');
-           Shiny.onInputChange('rows',
-           table.rows('.selected').indexes().toArray());
-                                              });}" 
+           Shiny.onInputChange('rows', table.rows('.selected').indexes().toArray());
+                                        });}" 
 
 * The goal is to enable the user to select a group (row) for analysis, but if they need to choose (click) another group the original selection will be moved and the drop-down box in the sidebar will be updated.
 
