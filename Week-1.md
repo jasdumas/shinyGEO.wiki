@@ -9,12 +9,12 @@ Here is my tasks from the proposal:
 
 * Currently the callback functions in the `server-output.R` script enable a user to select and highlight their group for analysis but once another group (row) is clicked on, the original selection is still highlighted in the drop-down box and doesn't update with the current selection.
 
-`callback = "function(table) {
- table.on('click.dt', 'tr', function() {
- $(this).toggleClass('selected');
- Shiny.onInputChange('rows',
- table.rows('.selected').indexes().toArray());
-                                              });}"`
+           callback = "function(table) {
+           table.on('click.dt', 'tr', function() {
+           $(this).toggleClass('selected');
+           Shiny.onInputChange('rows',
+           table.rows('.selected').indexes().toArray());
+                                              });}" 
 
 * The goal is to enable the user to select a group (row) for analysis, but if they need to choose (click) another group the original selection will be moved and the drop-down box in the sidebar will be updated.
 
