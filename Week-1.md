@@ -39,7 +39,7 @@
            });
            }"
 
-Commit SSA:
+Commit: https://github.com/jasdumas/GEO-AWS/commit/7a343d7041f85bf5dbc4da03e0c5c0020513bd38
 
 #### May 17th
 
