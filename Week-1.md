@@ -1,23 +1,47 @@
 ### Pre-GSoC work
-* May 16th
 
-Here are my tasks from the proposal for week 1:
+#### Here are my tasks from the proposal for week 1:
 
 >**Task**: Improve phenotypic parameter selection method of clicking groups and adding to a input field for group comparison, which is similar to how GEO2R creates groups for comparison.
 
 >**Method**: Utilize DataTables plugin for jQuery and its API for row highlighting and accessing data contained in the table; enable HTML tags within the ui.r script, JavaScript I() functions, and CSS to complete and “send” selections to the control panel group boxes based on their class (unselected versus selected rows). This feature will offer a more intuitive sample group selection and customization that they may already be accustomed to if coming from the GEO2R tool.
 
-* Currently the callback functions in the `server-output.R` script enable a user to select and highlight their group for analysis but once another group (row) is clicked on, the original selection is still highlighted in the drop-down box and doesn't update with the current selection.
+***
+#### May 16th
 
-           callback = "function(table) {
-           table.on('click.dt', 'tr', function() {
-           $(this).toggleClass('selected');
-           Shiny.onInputChange('rows', table.rows('.selected').indexes().toArray());
+* Currently the callback functions in the `server-output.R` script enable a user to select and highlight their group for analysis but once another group (row) is clicked on, the original selection is still highlighted in the drop-down box and doesn't update with the current selection for both the clinical summary and the full clinical datatable.
+
+           callback = "function(table) {               # passing the table as the input
+           table.on('click.dt', 'tr', function() {     # ... once a row is clicked
+           $(this).toggleClass('selected');            # the class of the current clicked row is changed to 'selected
+           Shiny.onInputChange('rows', table.rows('.selected').indexes().toArray()); 
                                         });}" 
+* callback's are a JavaScript function to be applied to the DataTable object. This is useful for DataTables plug-ins, which often require the DataTable instance to be available (http://datatables.net/extensions/). 
+
+* The table is passed to the function and on the table click that current selection has its class changed to 'selected' (http://api.jquery.com/toggleClass/)
 
 * The goal is to enable the user to select a group (row) for analysis, but if they need to choose (click) another group the original selection will be moved and the drop-down box in the sidebar will be updated.
 
 * I'm learning and reviewing jQuery via [Codecademy.com](http://www.codecademy.com/en/tracks/jquery) to get a better understanding of how to modify the callback function for group selection. 
+
+* I also performed an inspect element (via Google Chrome browser) on the GEO2R tool to reveals the code structure for there `jquery.tableselector.js` (https://www.dropbox.com/sc/hnfviah9pgq90y3/AAAXxuo-o6KM33PZZ1aobLy9a). In this format the user has the ability to select one row for analysis and add multiple them to a group by holding down the shift button.
+
+* I found a great and **solution** [example](https://github.com/rstudio/shiny/issues/613#issuecomment-62816477). I had been experimenting with including a [.off()](https://datatables.net/reference/api/off%28%29) method to stop listening to when a user would click another row, after several attempts to place it in the callback function I got either no highlighting or the rows would not being returned. From my research into the individual lines of the original callback it was clear that the rows were be accessed by toggling their class to 'selected' and that if they were toggled/or had there class removed that would give our desired effect. The solution to this tasks makes use of the method .removeClass('selected'). This solution is proof of the strong community bonds and knowledge base of Shiny and R and leaves more time for me this summer to dive deep into the core functionality of this web app. 
+
+           function(table) {
+           table.on('click.dt', 'tr', function() {
+           $(this).closest('table').find('.selected').each(function(){  # This is the new addition
+              $(this).removeClass('selected');                          # removes the class if another is clicked
+           });
+           $(this).toggleClass('selected');
+           Shiny.onInputChange('rows',
+           table.rows('.selected').indexes().toArray());
+           });
+           }"
+
+Commit SSA:
+
+
 
 ***
 
