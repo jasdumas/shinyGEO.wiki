@@ -43,6 +43,8 @@ Commit SSA:
 
 #### May 17th
 
+* Taking a page from Trey Causey's recent blog post [Software Development Skills for Data Scientists](http://treycausey.com/software_dev_skills.html) and including _good_ comments throughout the scripts to inform anyone about functionality and my thought process.
+
 ***
 
 ### Week 1 
