@@ -28,7 +28,7 @@
 
 * I found a great and **solution** [example](https://github.com/rstudio/shiny/issues/613#issuecomment-62816477). I had been experimenting with including a [.off()](https://datatables.net/reference/api/off%28%29) method to stop listening to when a user would click another row, after several attempts to place it in the callback function I got either no highlighting or the rows would not being returned. From my research into the individual lines of the original callback it was clear that the rows were be accessed by toggling their class to 'selected' and that if they were toggled/or had there class removed that would give our desired effect. The solution to this tasks makes use of the method .removeClass('selected'). This solution is proof of the strong community bonds and knowledge base of Shiny and R and leaves more time for me this summer to dive deep into the core functionality of this web app. 
 
-           function(table) {
+           callback = "function(table) {
            table.on('click.dt', 'tr', function() {
            $(this).closest('table').find('.selected').each(function(){  # This is the new addition
               $(this).removeClass('selected');                          # removes the class if another is clicked
