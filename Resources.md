@@ -40,7 +40,7 @@ This page is filled with a nice aggregation of links from the web that enhance m
 *  [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual#TOC-Bioconductor) 
 
 ### R Package Development
-*  [Bioonductor Submission Guidelines](http://www.bioconductor.org/developers/package-submission/)
+*  [Bioconductor Submission Guidelines](http://www.bioconductor.org/developers/package-submission/)
 
 * [Writing an R package from scratch by Hilary Parker](http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
 
