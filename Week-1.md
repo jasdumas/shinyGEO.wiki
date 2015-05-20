@@ -24,9 +24,9 @@
 
 * I'm learning and reviewing jQuery via [Codecademy.com](http://www.codecademy.com/en/tracks/jquery) to get a better understanding of how to modify the callback function for group selection. 
 
-* I also performed an inspect element (via Google Chrome browser) on the GEO2R tool to reveals the code structure for there `jquery.tableselector.js` (https://www.dropbox.com/sc/hnfviah9pgq90y3/AAAXxuo-o6KM33PZZ1aobLy9a). In this format the user has the ability to select one row for analysis and add multiple them to a group by holding down the shift button.
+* I also performed an inspect element (via Google Chrome browser) on the GEO2R tool to reveals the code structure for there `jquery.tableselector.js` (https://www.dropbox.com/sc/hnfviah9pgq90y3/AAAXxuo-o6KM33PZZ1aobLy9a). In this format the user has the ability to select one row for analysis and add multiple row selections to a group by holding down the shift button.
 
-* I found a great and **solution** [example](https://github.com/rstudio/shiny/issues/613#issuecomment-62816477). I had been experimenting with including a [.off()](https://datatables.net/reference/api/off%28%29) method to stop listening to when a user would click another row, after several attempts to place it in the callback function I got either no highlighting or the rows would not being returned. From my research into the individual lines of the original callback it was clear that the rows were be accessed by toggling their class to 'selected' and that if they were toggled/or had there class removed that would give our desired effect. The solution to this tasks makes use of the method .removeClass('selected'). This solution is proof of the strong community bonds and knowledge base of Shiny and R and leaves more time for me this summer to dive deep into the core functionality of this web app. 
+* I found a great **solution** [example](https://github.com/rstudio/shiny/issues/613#issuecomment-62816477). I had been experimenting with including a [.off()](https://datatables.net/reference/api/off%28%29) method to stop listening to when a user would click another row, after several attempts to place it in the callback function I got either no highlighting or the rows would not being returned. From my research into the individual lines of the original callback it was clear that the rows were be accessed by toggling their class to 'selected' and that if they were toggled/or had there class removed that would give our desired effect. The solution to this tasks makes use of the method .removeClass('selected'). This solution is proof of the strong community bonds and knowledge base of Shiny and R and leaves more time for me this summer to dive deep into the core functionality of this web app. 
 
            callback = "function(table) {
            table.on('click.dt', 'tr', function() {
@@ -53,7 +53,7 @@ Commit: https://github.com/jasdumas/GEO-AWS/commit/7a343d7041f85bf5dbc4da03e0c5c
   All sub-lists in "choices" must be named.**
 
 
-* Taking a page from Trey Causey's recent blog post [Software Development Skills for Data Scientists](http://treycausey.com/software_dev_skills.html) and including _good_ comments throughout the scripts to inform anyone about functionality and my thought process.
+* I'm taking a page from Trey Causey's recent blog post [Software Development Skills for Data Scientists](http://treycausey.com/software_dev_skills.html) and including _good_ comments throughout the scripts to inform anyone about functionality and my thought process. This will be an ongoing effort for the summer
 
 ***
 
