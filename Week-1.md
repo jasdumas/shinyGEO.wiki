@@ -53,10 +53,12 @@ Commit: https://github.com/jasdumas/GEO-AWS/commit/7a343d7041f85bf5dbc4da03e0c5c
   All sub-lists in "choices" must be named.**
 
 
-* I'm taking a page from Trey Causey's recent blog post [Software Development Skills for Data Scientists](http://treycausey.com/software_dev_skills.html) and including _good_ comments throughout the scripts to inform anyone about functionality and my thought process. This will be an ongoing effort for the summer
-
 ***
 
 ### Week 1 
 
-* May 25th
+#### May 25th
+
+* Today is the official start of the program, and I made a "house keeping" commit, to clean up spacing, comments, and removed table tools on the full clinical table. I'm taking a page from Trey Causey's recent blog post [Software Development Skills for Data Scientists](http://treycausey.com/software_dev_skills.html) and including _good_ comments throughout the scripts to inform anyone about functionality and my thought process. This will be an ongoing effort for the summer
+
+* I'm also watching a RStudio webinar: [_How to start with Shiny – Part 1 by Garrett Grolemund_](http://www.rstudio.com/resources/webinars/). Its the first official instruction video I've watched which nicely explains some architectural concepts.
