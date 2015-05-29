@@ -62,3 +62,7 @@ Commit: https://github.com/jasdumas/GEO-AWS/commit/7a343d7041f85bf5dbc4da03e0c5c
 * Today is the official start of the program, and I made a "house keeping" commit, to clean up spacing, comments, and removed table tools on the full clinical table. I'm taking a page from Trey Causey's recent blog post [Software Development Skills for Data Scientists](http://treycausey.com/software_dev_skills.html) and including _good_ comments throughout the scripts to inform anyone about functionality and my thought process. This will be an ongoing effort for the summer
 
 * I'm also watching a RStudio webinar: [_How to start with Shiny – Part 1 by Garrett Grolemund_](http://www.rstudio.com/resources/webinars/). Its the first official instruction video I've watched which nicely explains some architectural concepts.
+
+#### May 29
+
+* I've been researching a lot into the capabilities of the RStudio DT package and it has become clear that this "nice to have" tasks in the proposal is going to need to be infused with the current state of the GEO-AWS tool sooner rather than later. The DT package has some for lack of a better word _slick_ features that I'm going to take advantage of for the full clinical table when it comes to selecting multiple groups of rows (patients) such as appending a row of check boxes and excel-like navigation features. Also as planned for this week I don't think I'll be making any use of the original data tables API but I hope this change makes for a smooth transition for enabling survival analysis and the editable tables portion.
