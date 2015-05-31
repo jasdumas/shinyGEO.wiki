@@ -66,3 +66,15 @@ Commit: https://github.com/jasdumas/GEO-AWS/commit/7a343d7041f85bf5dbc4da03e0c5c
 #### May 29
 
 * I've been researching a lot into the capabilities of the RStudio DT package and it has become clear that this "nice to have" tasks in the proposal is going to need to be infused with the current state of the GEO-AWS tool sooner rather than later. The DT package has some for lack of a better word _slick_ features that I'm going to take advantage of for the full clinical table when it comes to selecting multiple groups of rows (patients) such as appending a row of check boxes and excel-like navigation features. Also as planned for this week I don't think I'll be making any use of the original data tables API but I hope this change makes for a smooth transition for enabling survival analysis and the editable tables portion.
+
+#### May 31
+
+* To test out some of the functionality of the DT app, I have a small test app using the mtcars dataset. There are a lot of cool features that would have been more difficult to implement with the original data table function from shiny. Here are some nice features that I can see using on the GEO-AWS tool:
+
+    1. **Filters**: These can be easily positioned, and having those filter boxes for the the individual columns at the top of the page is user friendly.
+
+    2. **colReorder**: Having the ability to move the columns around will be a helpful feature to align pertinent information together next to each other to easy viewing
+
+    3. **row selection**: The original data table capability for row selection came from the callback function for the literal jQuery. This is a **default** feature in the DT package!
+
+* I'm trying to merge the DT package to the GEO-AWS app now, but there is an issue getting the selected rows to read back as a singular selection (as the jQuery currently does). All I have to do is add `selection = 'single'` within the datatable widget to have the single row selection (with the purple highlighting). The current output is a verbaitemTextOutput, but it displays all of the rows selected. I'm able to access the rows by using the info about the current state of the table (ie: `input$cars_rows_selected`)...I'm thinking that I need to access another state like `input$cars_rows_current_selected`. The DT table has a lot of documentation but it seems that the package is still generating enhancements every few days. It also looks like they maybe [launching on CRAN](https://github.com/rstudio/DT/issues/82#issuecomment-107103525) this upcoming week which will hopefully provide some stabilization. I have also comment on a [issue #78](https://github.com/rstudio/DT/issues/78#issuecomment-107247640) to see about granting access to the current state of singular row selections.
