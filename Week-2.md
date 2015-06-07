@@ -19,3 +19,8 @@
 
 * Also after reloading the application I think the jQuery gets _wonky_ from the `selection = 'single'` option for the datatable widget.
    
+#### June 7
+
+* I have been bogged down with Homework and completing my final but this week I was able to have the drop-down populated with the single row selection for the clinical summary table!
+
+* My goal for this week is to still work on the editing capabilities for the full data table for week 3 since the week 3 tasks of gene isolation has already been completed (from the original starter template). More to come soon
