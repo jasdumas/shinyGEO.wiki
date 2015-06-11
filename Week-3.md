@@ -12,3 +12,13 @@
 #### June 10
 
 * I'm hoping to get a list together of "messy" datasets that would need to "cleaned"
+
+#### June 11
+
+* I mediated a error with the server = TRUE parameter
+
+* I need to install shinyBS and get a demo (of both methods of cleaning the dataset) up and running for my meeting with Dr. Dancik tomorrow and get his opinion about which works better
+
+* I also need/want to add some **R package features** to enable others to easily see/check/copy the code. So that someone can download the application straight from github: 
+`devtools::install_github("jasdumas/GEO-AWS")`
+I'll be referencing my _NEW_ R packages book by Hadley Wickham and of course Hilary Parker's [post](http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/) on creating R packages from scratch. I'm also going to investigate adding some tests.
