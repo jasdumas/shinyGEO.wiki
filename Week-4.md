@@ -21,3 +21,5 @@ Work flow:
 1. display a boxplot of expression values
 1. provide options: auto-detect, Yes, No to determine if those values are on the log scale and what the user wants to do with them
 1. allow the user to proceed with the rest of the application once they have selected the options
+
+* I just implemented a way for the user to determine the groups to define for survival analysis!
