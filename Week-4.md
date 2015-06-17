@@ -32,4 +32,5 @@ Work flow:
 * My editable tables (on the cars/iris example) are not fully working and I think I found out why in this issue from [Issue #20](https://github.com/rstudio/DT/issues/20), and comment from Yihui Xie:
 
 > "datatable() knows nothing about the relationship between the new data and the old data"
+   
    * My current state of the example code has a work around to leave the find input box as the original and on;ly change the replace box and then the table will update to the newest table.
