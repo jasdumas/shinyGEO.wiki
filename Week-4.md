@@ -33,4 +33,4 @@ Work flow:
 
 > "datatable() knows nothing about the relationship between the new data and the old data"
    
-   * My current state of the example code has a work around to leave the find input box as the original and on;ly change the replace box and then the table will update to the newest table.
+* My current state of the example code has a work around to leave the find input box as the original and on;ly change the replace box and then the table will update to the newest table.
