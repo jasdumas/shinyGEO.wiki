@@ -22,4 +22,14 @@ Work flow:
 1. provide options: auto-detect, Yes, No to determine if those values are on the log scale and what the user wants to do with them
 1. allow the user to proceed with the rest of the application once they have selected the options
 
-* I just implemented a way for the user to determine the groups to define for survival analysis!
+* ~~I just implemented a way for the user to determine the groups to define for survival analysis!~~
+
+
+#### June 17
+
+* Scratch that previous commit for the group selection boxes - I need to append checkboxes to each row in  order to allow the user to perform survival analysis on all of the samples (and choose which rows to exclude). I also need to devise a method for multi-selecting rows based on using 'Shift'. Maybe I could have all of the rows pre-selected, similar to this [example](https://github.com/rstudio/DT/issues/93#issuecomment-111001538). I'm going to reverse that change commit.
+
+* My editable tables (on the cars/iris example) are not fully working and I think I found out why in this issue from [Issue #20](https://github.com/rstudio/DT/issues/20), and comment from Yihui Xie:
+
+> "datatable() knows nothing about the relationship between the new data and the old data"
+   * My current state of the example code has a work around to leave the find input box as the original and on;ly change the replace box and then the table will update to the newest table.
