@@ -33,4 +33,10 @@ Work flow:
 
 > "datatable() knows nothing about the relationship between the new data and the old data"
    
-* My current state of the example code has a work around to leave the find input box as the original and on;ly change the replace box and then the table will update to the newest table.
+* My current state of the example code has a work around to leave the find input box as the original and only change the replace box and then the table will update to the newest table.
+
+#### June 18
+
+* I have rudimentary quality control module to display the expression profiles and allow the user to select whether or not the samples look fair to compare and applying a log2 transformation to the data. From [Wikipedia](https://en.wikipedia.org/wiki/Data_transformation_(statistics)): 
+
+>In statistics, data transformation is the application of a deterministic mathematical function to each point in a data set — that is, each data point zi is replaced with the transformed value yi = f(zi), where f is a function. Transforms are usually applied so that the data appear to more closely meet the assumptions of a statistical inference procedure that is to be applied, or to improve the interpretability or appearance of graphs.
