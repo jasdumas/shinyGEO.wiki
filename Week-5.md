@@ -15,3 +15,13 @@
 
 * I'm researching some shiny resources to help my understanding of `reactiveValues()` and this [tutorial from RStudio](https://vimeo.com/rstudioinc/review/131218530/212d8a5a7a/#t=1h22m47s) is making the most sense right now.
 
+
+#### June 25
+
+* **Editable tables are now working!** in addition to that the table is re-rendered to the original value if the initial GEO submit button is pressed.
+
+* I have also implemented a gsub() component to allow for partial find/replacement. There really is a difference in x[] and x[[]] and also reading the documentation saves time and boosts comprehension :+1: So the user will be able to simply select a checkbox for either partial find/replace within a cell or unselect it and do complete find/replace. 
+
+* I have a nifty survival example script from Dr. Dancik that includes a plotting function and have laid the groundwork in the form of comments and a new bsModal window on the Survival tab that will allow the user to select the appropriate (pre-edited) columns to include in the function.
+
+* I still need to finish writing a function to return a sample of the boxplots for the Expression profiles instead of all of them (ie type in GSE13507 and witness true cluttering of all **200+** samples!) & I need to include a way to handle special characters !@#$%^&*()
