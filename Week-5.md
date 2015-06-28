@@ -25,3 +25,17 @@
 * I have a nifty survival example script from Dr. Dancik that includes a plotting function and have laid the groundwork in the form of comments and a new bsModal window on the Survival tab that will allow the user to select the appropriate (pre-edited) columns to include in the function.
 
 * I still need to finish writing a function to return a sample of the boxplots for the Expression profiles instead of all of them (ie type in GSE13507 and witness true cluttering of all **200+** samples!) & I need to include a way to handle special characters !@#$%^&*()
+
+#### June 28
+
+* Several things were updated/fixed:
+
+1. The auto-detect for the log2 transformation was updated from a or (|) statement to an (&) and statement
+
+1. The title of the expression plot was updated to reflect either "selected samples" or "samples" depending on how many samples are returned.
+
+1. There is now a method to return only 30 samples if the number of samples in the data set exceed that which improves the graphics
+
+1. The full clinical data table had its overall filter removed and the summary table had all of its filters removed
+
+1. My mentor Dr. Dancik made some awesome changes to the UI which were merged from a pull request!
