@@ -21,3 +21,8 @@
 #### July 25
 
 * One more step closer to completing the Survival Analysis. This has pretty much been one of the hardest deliverables in my proposal and has spanned passed my predicted timeline in the proposal. The time and outcome columns can be simultanuously edited and the blank spaces, that I thought were NA's are now removed. I had a found some options to remove NA's that existed in the base:: such as `na.omit` and `complete.cases` and neither of those worked so I threw in a `View()` in the parse.modal reactive to get an understanding of how the table was being displayed and after googling a bit I came across this solution on [stackoverflow](http://stackoverflow.com/questions/24576470/r-remove-rows-with-empty-strings-from-data-frame-across-all-columns). So lesson of the morning is that NA &ne; NaN &ne;"" aka NULL strings
+
+
+#### July 26
+
+![](https://pbs.twimg.com/media/CK2SrKVWoAALXDM.jpg:large)
