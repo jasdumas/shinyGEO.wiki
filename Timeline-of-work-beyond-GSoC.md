@@ -1,6 +1,8 @@
 #### Purpose:
 
-This is a timeline which lists tasks and milestones to be completed beyond the Google summer of code program (ending on August 21st 2015) to complete the Gene Expression Omnibus Analysis with Shiny tool. I also can only submit a sample of the work I've had done by 21 August, 2015 (I may need to make another branch of of the existing repo as continuation work)
+This is a timeline which lists tasks and milestones to be completed beyond the Google summer of code program (ending on August 21st 2015) to complete the Gene Expression Omnibus Analysis with Shiny tool. 
+
+Note: I also can only submit a sample of the work I've had done by 21 August, 2015 (I may need to make another branch of of the existing repo as continuation work)
 
 
 #### Objective:
@@ -18,7 +20,7 @@ The focus of milestones in the timeline following the GSoC:
 
 1. Manual testing of data sets that have survival information 
 1. Document workflow and improve as needed / streamline
-1. Automated testing of some functions using `testthat` package in particular the functions `plot.shiny.km.R` and 'stripchart2.R`
+1. Automated testing of some functions using `testthat` package in particular the functions `plot.shiny.km.R` and `stripchart2.R`
 1. Specific web application testing with [`RSelenium`](http://johndharrison.github.io/RSOCRUG/#1) package after being deployed (possibly for a dry run on the free shiny cloud service)
 1. Cross-browser compatibility
 1. Identify the cut-off of (too) large Geo Series for download limits with Shiny
