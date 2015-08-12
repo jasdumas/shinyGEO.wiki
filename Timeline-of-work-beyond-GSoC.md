@@ -41,7 +41,7 @@ _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
 1. Background Research 
    1. Biology, Gene Expression, Microarray Data
    1. Existing tools and limitations
-   1. Use cases of GEO-AWS
+   1. Use cases of GEO-AWS => **we also need to decide on a official name!**
 1. Writing and Revision draft with Dr. Dancik
 
 _Links & Ideas_: [Instructions for Authors](http://www.oxfordjournals.org/our_journals/bioinformatics/for_authors/index.html)
