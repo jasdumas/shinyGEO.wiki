@@ -6,3 +6,8 @@ Here are my tasks for week 12:
 
 
 ***
+
+#### August 13
+
+* Experimenting with report layout and some formatting issues with the knitr report
+* Added a download button and still debugging the print output
