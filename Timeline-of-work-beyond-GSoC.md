@@ -18,6 +18,8 @@ The focus of milestones in the timeline following the GSoC:
 
 #### 1. Testing (2-3 weeks)
 
+**August 28 - September 11th / September 18th**
+
 1. Manual testing of data sets that have survival information 
 1. Document workflow and improve as needed / streamline
 1. Automated testing of some functions using `testthat` package in particular the functions `plot.shiny.km.R` and `stripchart2.R`
@@ -30,6 +32,8 @@ _Links & Ideas_: [RSelenium: Testing Shiny Apps](http://rpubs.com/johndharrison/
 
 #### 2. Hosting / Deployment (1-2 weeks)
 
+**September 18th - September 25th / October 2nd**
+
 1. Reconfigure the current scripts in the repository with the necessary files for package deployment to Bioconductor and installation from github directly
 1. Initiate a project on RStudio IDE
 1. Decide on host methods (free shinyapps.io or free shiny server or both options)
@@ -37,6 +41,8 @@ _Links & Ideas_: [RSelenium: Testing Shiny Apps](http://rpubs.com/johndharrison/
 _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
 
 #### 3. Research Paper (4 weeks)
+
+**October 2nd - October 30th**; Submit to Bioinformatics for Review on **November 1st/2nd** 
 
 1. Background Research 
    1. Biology, Gene Expression, Microarray Data
