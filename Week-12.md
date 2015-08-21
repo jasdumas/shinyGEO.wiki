@@ -22,3 +22,9 @@ Here are my tasks for week 12:
 * I then made some UI changes yesterday including conditional panel changes and icons on the navigation
 
 * This last week is the focused on getting the knitr report functioning and a decent stopping point to submit my code for the program 
+
+#### August 21
+
+* I'm at a good stopping point for submitting my code sample to Google by the pencil's down deadline today.
+
+* I'm going to be continuing on with the project and will be making additional contributions. Stay tuned...
