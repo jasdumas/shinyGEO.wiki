@@ -4,6 +4,7 @@ This is a timeline which lists tasks and milestones to be completed beyond the G
 
 Note: I also can only submit a sample of the work I've had done by 21 August, 2015 (I may need to make another branch of of the existing repo as continuation work)
 
+[Open Tasks](https://github.com/jasdumas/GEO-AWS/wiki/Open-Tasks)
 
 #### Objective:
 
