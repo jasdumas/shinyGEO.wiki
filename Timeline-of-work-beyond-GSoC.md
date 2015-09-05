@@ -35,8 +35,8 @@ _Links & Ideas_: [RSelenium: Testing Shiny Apps](http://rpubs.com/johndharrison/
 
 **September 18th - September 25th / October 2nd**
 
-1. Reconfigure the current scripts in the repository with the necessary files for package deployment to Bioconductor and installation from github directly
-1. Initiate a project on RStudio IDE
+1. ~~Reconfigure the current scripts in the repository with the necessary files for package deployment to Bioconductor and installation from github directly~~ :white_check_mark:
+1. ~~Initiate a project on RStudio IDE~~ :white_check_mark:
 1. Decide on host methods (free shinyapps.io or free shiny server or both options)
 
 _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
