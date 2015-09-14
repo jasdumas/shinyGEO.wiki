@@ -1,4 +1,4 @@
-### To-Do list for Fall 2015 work for GEO-AWS
+### To-Do list for Fall 2015 work for shinyGEO
 
 1. Limit the GSE numbers available to the user. The user should only be able to download series corresponding to experiments containing expression profiles. This way the user cannot mistakenly download an inappropriate dataset (such as a methylation dataset). It should be straightforward to get the accession numbers from GEO. Then instead of a text box we'd use a drop-down box for the user to select the series to download. Update: This is done. However, we want an option to override this so that a user can download a GSE number not in the list.  We will also need a way to periodically update the lists using the scripts in platforms/ and series/. We will need to discuss this at a later date.
 
