@@ -10,7 +10,7 @@ Note: I also can only submit a sample of the work I've had done by 21 August, 20
 
 The focus of milestones in the timeline following the GSoC:
 
-1. Testing 
+1. Testing / Open Tasks
 1. Hosting / Deployment
 1. Drafting, and writing a Manuscript to be submitted to [Bioinformatics](http://bioinformatics.oxfordjournals.org/)
 
@@ -21,6 +21,7 @@ The focus of milestones in the timeline following the GSoC:
 
 **August 28 - September 11th / September 18th**
 
+1. Complete Individual Open Tasks
 1. Manual testing of data sets that have survival information 
 1. Document workflow and improve as needed / streamline
 1. Automated testing of some functions using `testthat` package in particular the functions `plot.shiny.km.R` and `stripchart2.R`
