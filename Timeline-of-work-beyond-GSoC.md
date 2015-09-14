@@ -38,6 +38,8 @@ _Links & Ideas_: [RSelenium: Testing Shiny Apps](http://rpubs.com/johndharrison/
 1. ~~Reconfigure the current scripts in the repository with the necessary files for package deployment to Bioconductor and installation from github directly~~ :white_check_mark:
 1. ~~Initiate a project on RStudio IDE~~ :white_check_mark:
 1. Decide on host methods (free shinyapps.io or free shiny server or both options)
+1. Host an example app on shinyapps.io for practice
+1. ~~Decide on an official name~~ :white_check_mark: **shinyGEO**
 
 _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
 
@@ -47,8 +49,8 @@ _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
 
 1. Background Research 
    1. Biology, Gene Expression, Microarray Data
-   1. Existing tools and limitations
-   1. Use cases of GEO-AWS => **we also need to decide on a official name!**
+   1. Existing tools and their limitations
+   1. Use cases of shinyGEO and its importance
 1. Writing and Revision draft with Dr. Dancik
 
 _Links & Ideas_: [Instructions for Authors](http://www.oxfordjournals.org/our_journals/bioinformatics/for_authors/index.html)
