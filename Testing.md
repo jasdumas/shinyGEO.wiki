@@ -14,4 +14,5 @@ GSE21501 | GPL4133 | 25737 | F | characteristics_ch2.2 | c("t stage: ","t stage:
 GSE24450 | GPL6947 | ILMN_1762337 | T | characteristics_ch1.3 | c("bddm status: 0 (no event or censored)","bddm status: 1 (breast cancer death or distant metastasis)") | FC = 0.99, P =0.033|[GSE24450](https://www.dropbox.com/s/wcrxy35ffyxrbue/GSE24450.jpeg?dl=0)
 GSE17536 | GPL570 | 229819_at | T | characteristics_ch1.2 | c("ethnicity: black","ethnicity: caucasian","ethnicity: hispanic","ethnicity: other (not caucasian, black, or hispanic)")| 0.3 | [GSE17536](https://www.dropbox.com/s/ewnyf9csoqtuha8/GSE17536.jpeg?dl=0)
 GSE22220 | GPL6098 | 5340670 | T | characteristics_ch1.5 | c("tumour grade: .","tumour grade: 1","tumour grade: 2","tumour grade: 3") | 0.377 | [GSE22220](https://www.dropbox.com/s/dod84o5r98tz69m/GSE22220.jpeg?dl=0)
+GSE25065 | GPL96 | 219488_at | F | characteristics_ch1.9 | c("grade: 1","grade: 2","grade: 3") | 0.2 | [GSE25065](https://www.dropbox.com/s/fmyeycssg1p8xjd/GSE25065.jpeg?dl=0)
 
