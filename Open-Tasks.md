@@ -22,3 +22,5 @@
 1. If a gene symbol column cannot be found in the selected platform, allow users to view platform data and select the appropriate gene/probe column to analyze.
 
 1. Limit the number of columns that can be selected at anytime (1 column for differential expression, 2 for survival analyses). This will have to managed by observing the number of selected columns and if updating it accordingly. For example, if a column is already selected under the differential expression analysis, selection of a new column should (a) add that column to the drop down box and (b) remove (unhighlight) the previously selected column.
+
+1. Investigate color, [shiny themes](http://rstudio.github.io/shinythemes/), [ECSU](http://www1.easternct.edu/universityrelations/files/2015/06/AthleticStandards.pdf) color theme for the application -- there is already a branch, called shiny themes designated for this experiment in color/branding
