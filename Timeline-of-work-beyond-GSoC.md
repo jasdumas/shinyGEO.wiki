@@ -22,7 +22,7 @@ The focus of milestones in the timeline following the GSoC:
 **August 28 - September 11th / September 18th**
 
 1. Complete Individual Open Tasks
-1. Manual testing of data sets that have survival information 
+1. [Manual testing](https://github.com/jasdumas/shinyGEO/wiki/Testing) of data sets that have survival information 
 1. Document workflow and improve as needed / streamline
 1. Automated testing of some functions using `testthat` package in particular the functions `plot.shiny.km.R` and `stripchart2.R`
 1. Specific web application testing with [`RSelenium`](http://johndharrison.github.io/RSOCRUG/#1) package after being deployed (possibly for a dry run on the free shiny cloud service)
