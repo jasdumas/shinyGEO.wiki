@@ -1,7 +1,3 @@
-## Data sets with Survival Information
-
-GSE28735 // Can't find Gene Symbol
-
 ## Testing Results
 
 GSE Number | GPL Platform | Probe | log2 | DE cols | DE Groups | p-value | screenshot
