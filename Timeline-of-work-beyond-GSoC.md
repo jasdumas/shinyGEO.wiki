@@ -55,3 +55,9 @@ _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
 1. Writing and Revision draft with Dr. Dancik
 
 _Links & Ideas_: [Instructions for Authors](http://www.oxfordjournals.org/our_journals/bioinformatics/for_authors/index.html)
+
+#### 4. Conference
+** Summer 2016 **
+1. Poster presentation of work at [useR 2016](http://user2016.org/) - June 27 - June 30 2016 @ Stanford University, Stanford, California
+
+_Links & Ideas_: [NumFOCUS Small travel Grant](http://numfocus.org/projects/apply-for-grant.html), DePaul Adult Student Professional Development fund 
