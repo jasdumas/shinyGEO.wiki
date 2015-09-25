@@ -58,7 +58,7 @@ _Links & Ideas_: [Instructions for Authors](http://www.oxfordjournals.org/our_jo
 
 #### 4. Conference
 
-** Summer 2016 **
+**Summer 2016**
 
 1. Poster presentation of work at [useR 2016](http://user2016.org/) - June 27 - June 30 2016 @ Stanford University, Stanford, California
 
