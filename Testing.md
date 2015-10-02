@@ -2,7 +2,8 @@
 
 GSE Number | GPL Platform | Probe | Time col | Outcome col | Time edit  | Outcome edit | p-value | screenshot
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ----------- | ------------
-GSE19915 | GPL3883 | 4465 | characteristics_ch1.4 | characteristics_ch1.3 |
+GSE19915 | GPL3883 | 4465 | characteristics_ch1.4 | characteristics_ch1.3 | "follow up time (months): " | "dead of disease: NO" = 0, "dead of disease: YES" = 1 | 0.7801 | [KM plot](https://www.dropbox.com/s/qws1iyf7gw7gwow/Screen%20Shot%202015-10-02%20at%2010.04.17%20AM.jpeg?dl=0)
+GSE48276 | GPL14951 | ILMN_1762337 | characteristics_ch1.10 | characteristics_ch1.9 | "survival (mo): " | "dss censor: censored" = 0, "dss censor: uncensored" = 1| 0.1546 | [KM plot](https://www.dropbox.com/s/1amj3ymvpccppet/Screen%20Shot%202015-10-02%20at%2010.19.38%20AM.jpeg?dl=0)
 
 
 
