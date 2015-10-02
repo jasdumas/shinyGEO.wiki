@@ -1,7 +1,8 @@
 ## Survival Analysis Testing Results
 
-GSE Number | GPL Platform | Time col | Outcome col | Time edit  | Outcome edit | p-value | screenshot
------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | -----------
+GSE Number | GPL Platform | Probe | Time col | Outcome col | Time edit  | Outcome edit | p-value | screenshot
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ----------- | ------------
+GSE19915 | GPL3883 | 4465 | characteristics_ch1.4 | characteristics_ch1.3 |
 
 
 
