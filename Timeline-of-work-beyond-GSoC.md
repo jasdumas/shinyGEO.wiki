@@ -56,10 +56,12 @@ _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
 
 _Links & Ideas_: [Instructions for Authors](http://www.oxfordjournals.org/our_journals/bioinformatics/for_authors/index.html)
 
-#### 4. Conference
+#### 4. Conference / Events
 
 **Summer 2016**
 
-1. Poster presentation of work at [useR 2016](http://user2016.org/) - June 27 - June 30 2016 @ Stanford University, Stanford, California
+1. Poster presentation of work at [useR 2016](http://user2016.org/) - June 27 - June 30 2016 @ Stanford University, Stanford, California    
+1. Sign-up to speak & present at The [International Methods Colloquium](http://www.methods-colloquium.com/#!about1/c2xn)  
+1. Potentially do a small presentation for [CT Predictive Analytics meetup group](http://www.meetup.com/CT-Predictive-Analytics/) in West Hartford     
 
 _Links & Ideas_: [NumFOCUS Small travel Grant](http://numfocus.org/projects/apply-for-grant.html), DePaul Adult Student Professional Development fund 
