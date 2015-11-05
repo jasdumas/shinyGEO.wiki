@@ -48,11 +48,11 @@ _Links & Ideas_: [Shiny Documentation](http://shiny.rstudio.com/deploy/)
 
 **October 2nd - October 30th**; Submit to Bioinformatics for Review on **November 1st/2nd** 
 
-1. Background Research 
+1. ~~Background Research~~ 
    1. Biology, Gene Expression, Microarray Data
    1. Existing tools and their limitations
    1. Use cases of shinyGEO and its importance
-1. Writing and Revision draft with Dr. Dancik
+1. Writing and Revision draft with Dr. Dancik [in-progress]
 
 _Links & Ideas_: [Instructions for Authors](http://www.oxfordjournals.org/our_journals/bioinformatics/for_authors/index.html)
 
